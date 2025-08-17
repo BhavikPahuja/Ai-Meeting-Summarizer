@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  cursor: default;
+}
+
+textarea,
+input,
+button {
+  cursor: pointer;
+}
+
+* {
+  user-select: none;
+}
