@@ -17,12 +17,11 @@ export default function MeetingSummarizer() {
   const [isSending, setIsSending] = useState(false);
   const [message, setMessage] = useState("");
 
-  // TODO: Replace with your actual API keys and IDs
-  const GROQ_API_KEY =
-    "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";
-  const EMAILJS_USER_ID = "H72aRYISoe1fun9Zm";
-  const EMAILJS_SERVICE_ID = "service_b678pj5";
-  const EMAILJS_TEMPLATE_ID = "template_tfj6rtk";
+  // Use environment variables for API keys and IDs
+  const GROQ_API_KEY = import.meta.env.VITE_GROQ_API_KEY || "";
+  const EMAILJS_USER_ID = import.meta.env.VITE_EMAILJS_USER_ID || "";
+  const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || "";
+  const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "";
 
   const handleFileUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
